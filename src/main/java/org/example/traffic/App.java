@@ -11,6 +11,7 @@ public class App {
 
     public static void main(String[] args) {
 
+        //Load data resource
         List<TrafficRecord> data =
                 CSVReaderUtil.loadData("src/main/resources/traffic_optimization.csv");
 
